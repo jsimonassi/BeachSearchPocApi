@@ -1,0 +1,19 @@
+{
+  "version": 2,
+  "dgSpecHash": "I8amKsMf3/4=",
+  "success": true,
+  "projectFilePath": "/Users/joao.farias/RiderProjects/BeachSearchPocApi/BeachSearchPocApi/BeachSearchPocApi.csproj",
+  "expectedPackageFiles": [
+    "/Users/joao.farias/.nuget/packages/microsoft.aspnetcore.openapi/9.0.9/microsoft.aspnetcore.openapi.9.0.9.nupkg.sha512",
+    "/Users/joao.farias/.nuget/packages/microsoft.extensions.dependencyinjection.abstractions/8.0.0/microsoft.extensions.dependencyinjection.abstractions.8.0.0.nupkg.sha512",
+    "/Users/joao.farias/.nuget/packages/microsoft.extensions.logging.abstractions/8.0.0/microsoft.extensions.logging.abstractions.8.0.0.nupkg.sha512",
+    "/Users/joao.farias/.nuget/packages/microsoft.openapi/1.6.25/microsoft.openapi.1.6.25.nupkg.sha512",
+    "/Users/joao.farias/.nuget/packages/nredisstack/1.1.1/nredisstack.1.1.1.nupkg.sha512",
+    "/Users/joao.farias/.nuget/packages/pipelines.sockets.unofficial/2.2.8/pipelines.sockets.unofficial.2.2.8.nupkg.sha512",
+    "/Users/joao.farias/.nuget/packages/stackexchange.redis/2.9.25/stackexchange.redis.2.9.25.nupkg.sha512",
+    "/Users/joao.farias/.nuget/packages/swashbuckle.aspnetcore.swagger/9.0.6/swashbuckle.aspnetcore.swagger.9.0.6.nupkg.sha512",
+    "/Users/joao.farias/.nuget/packages/swashbuckle.aspnetcore.swaggerui/9.0.6/swashbuckle.aspnetcore.swaggerui.9.0.6.nupkg.sha512",
+    "/Users/joao.farias/.nuget/packages/system.io.pipelines/5.0.1/system.io.pipelines.5.0.1.nupkg.sha512"
+  ],
+  "logs": []
+}

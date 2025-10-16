@@ -1,0 +1,6 @@
+@BeachSearchPocApi_HostAddress = http://localhost:5095
+
+GET {{BeachSearchPocApi_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
